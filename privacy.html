@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RunLog privacy</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:#0A0E17; color:#E6E9F0; max-width:720px; margin:0 auto; padding:24px 18px 48px; line-height:1.55;}
+  h1{font-size:1.8rem; margin:0 0 4px;} h2{font-size:1.15rem; margin:28px 0 6px;}
+  a{color:#C6F135;} .meta{color:#9AA3B5; font-size:.9rem;}
+</style>
+</head>
+<body>
+<h1>RunLog privacy</h1>
+<p class="meta">RunLog and RunLog Coach, at runlog-app.github.io/runlog. Last changed 10 December 2026.</p>
+
+<h2>In short</h2>
+<p>RunLog is free and has no accounts and no server of its own. Everything you upload or type stays in your browser on your device. Nobody behind RunLog can see your runs, settings or anything else you keep in it.</p>
+
+<h2>What RunLog keeps, and where</h2>
+<p>Your runs, gym sessions, rest periods, races, training plan and settings are saved in your browser's own storage on the device you use. Backup files you save, and the automatic backup folder you choose, are files on your own device or in your own cloud folder.</p>
+
+<h2>Google Drive (only if you turn it on)</h2>
+<p>To keep a phone and a computer in step, you can sign in with Google in RunLog's Settings. RunLog then asks Google for one permission only: <b>to see, create and delete its own configuration data in your Google Drive</b> (Google's <code>drive.appdata</code> scope). With it, RunLog keeps a single hidden file, <code>runlog-sync.json</code>, in your Drive's app data folder. It holds the same data as a RunLog backup: your runs, sessions, races, plan and settings.</p>
+<ul>
+  <li>RunLog cannot see, open or change any other file in your Drive.</li>
+  <li>The file goes straight between your browser and Google. It never passes through a server of RunLog's, and RunLog never reads it anywhere but on your own devices.</li>
+  <li>RunLog does not ask for your name, email address or contacts, and doesn't keep your Google password. Google's short-lived access key is kept in your browser on that device and runs out after about an hour.</li>
+  <li>Your data is never sold, shared, used for advertising, or used to train AI.</li>
+  <li>Turn it off in RunLog's Settings at any time. To remove the file and RunLog's access, open Google Drive, Settings, <b>Manage apps</b>, find RunLog, and choose <b>Delete hidden app data</b> and <b>Disconnect from Drive</b>. You can also remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+<p>RunLog's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Other services RunLog talks to</h2>
+<ul>
+  <li><b>Weather</b> (only if you turn it on): Open-Meteo.com receives a place rounded to about 10 km and dates, never who you are.</li>
+  <li><b>Feedback</b> (only when you send some): your message goes by email to the developer through Web3Forms.</li>
+  <li><b>The app itself</b> is served by GitHub Pages, which, like any website host, sees that a page was requested.</li>
+</ul>
+
+<h2>Deleting everything</h2>
+<p>In RunLog, Update data, <b>Delete all my data from this browser</b> removes everything RunLog keeps on that device. Do it on each device you use, and remove the Google Drive file as above if you turned Drive sync on.</p>
+
+<h2>Questions</h2>
+<p>Use <b>Send feedback</b> at the foot of any RunLog page.</p>
+<p><a href="./">Open RunLog</a></p>
+</body>
+</html>

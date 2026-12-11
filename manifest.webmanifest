@@ -6,6 +6,7 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "related_applications": [{ "platform": "webapp", "url": "https://runlog-app.github.io/runlog/manifest.webmanifest" }],
   "background_color": "#0A0E17",
   "theme_color": "#0A0E17",
   "icons": [

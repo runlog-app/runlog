@@ -20,6 +20,16 @@ self.addEventListener('fetch', (e) => {
   const r = e.request;
   if (r.method !== 'GET' || !r.url.startsWith(SCOPE) || (OTHER && r.url.startsWith(OTHER))) return;
   const k = r.mode === 'navigate' ? SHELL : key(r.url);
+  // The page's own update check (2.17.1): ?update=… always goes to the network, and the new copy is
+  // kept for the reload that follows.
+  if (new URL(r.url).searchParams.has('update')) {
+    e.respondWith((async () => {
+      const res = await fetch(r.url, { cache: 'no-store', credentials: 'same-origin' });
+      if (res.ok) (await caches.open(CACHE)).put(k, res.clone());
+      return res;
+    })());
+    return;
+  }
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const net = fetch(r.mode === 'navigate' ? SHELL : r.url, { cache: 'no-cache', credentials: 'same-origin' }).then((res) => {
